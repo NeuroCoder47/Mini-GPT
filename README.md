@@ -192,7 +192,7 @@ This first ~500-iteration run validates the core scripts for a future production
 ### Pretraining loss
 
 <div align="center">
-  <img src="Assets/exact_pretraining_loss.webp" alt="Training loss, averaged training loss and validation loss over approximately 500 iterations" width="900">
+  <img src="Assets/exact_pretraining_loss.png" alt="Training loss, averaged training loss and validation loss over approximately 500 iterations" width="900">
 </div>
 
 The training loss begins near 10.9 and declines steadily. Near the end of the plotted run, average training loss is approximately 3.9 and validation loss is approximately 4.0. Their close trajectories suggest no pronounced train-validation divergence during the observed interval.
