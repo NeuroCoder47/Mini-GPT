@@ -202,7 +202,7 @@ The figure includes per-step training loss, logged average training loss, and va
 ### Validation perplexity
 
 <div align="center">
-  <img src="Assets/exact_validation_perplexity.webp" alt="Validation perplexity decreasing over approximately 500 training iterations" width="900">
+  <img src="Assets/exact_validation_perplexity.png" alt="Validation perplexity decreasing over approximately 500 training iterations" width="900">
 </div>
 
 Perplexity is derived from the validation cross-entropy using:
@@ -214,7 +214,7 @@ Validation perplexity falls from approximately 8,700 at the first recorded evalu
 ### Learning rate schedule (plotted experiment)
 
 <div align="center">
-  <img src="Assets/exact_learning_rate.webp" alt="Learning rate increasing linearly to 0.0003 at iteration 200 and remaining constant through the observed run" width="900">
+  <img src="Assets/exact_learning_rate.png" alt="Learning rate increasing linearly to 0.0003 at iteration 200 and remaining constant through the observed run" width="900">
 </div>
 
 The logged learning rate increases linearly to `3e-4` at iteration 200 and remains constant through the final plotted measurements. No warmdown is visible in this experimental window.
