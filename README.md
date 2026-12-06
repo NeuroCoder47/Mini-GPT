@@ -17,7 +17,7 @@
 
 ## Overview
 
-An end-to-end GPT-style language model pretraining project built in PyTorch, covering text preprocessing, tokenizer training, binary dataset preparation, autoregressive language modeling, optimization, validation, and checkpointing.
+An end-to-end 1 Billion Parameters GPT  language model pretraining project built in PyTorch, covering text preprocessing, tokenizer training, binary dataset preparation, autoregressive language modeling, optimization, validation, and checkpointing.
 
 The updated training pipeline uses **BF16 mixed precision**, document-boundary-aware target masking, large effective batches through gradient accumulation, fused AdamW, and a three-phase learning rate schedule. It is designed for learning and experimentation with techniques used in modern LLM pretraining.
 
